@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LGM Gerenciador de Conteúdo</title>
+<meta name="description" content="Ferramenta pessoal que publica, no horário programado, os vídeos curtos aprovados pelo próprio dono dos canais.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="./">LGM Gerenciador de Conteúdo</a>
+    <nav>
+      <a href="termos.html">Termos de uso</a>
+      <a href="privacidade.html">Política de privacidade</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>LGM Gerenciador de Conteúdo</h1>
+  <p class="lead">Ferramenta pessoal, instalada no computador do próprio criador, que organiza e publica os vídeos curtos
+  dos seus canais no YouTube, TikTok, Instagram e Facebook.</p>
+
+  <h2>Como funciona</h2>
+  <ol>
+    <li>O criador produz e revisa os vídeos dos seus próprios canais. Só os vídeos que ele <strong>aprova</strong> podem ser publicados.</li>
+    <li>Na tela "Postagem nas redes", ele conecta as suas contas pela página oficial de autorização de cada plataforma
+      (no TikTok, pelo Login Kit). O LGM nunca pede nem guarda a senha da conta.</li>
+    <li>Para cada canal, o criador escolhe as contas de destino, a legenda, as hashtags e os horários.</li>
+    <li>No horário marcado, ou quando o criador clica em "Postar agora", o LGM envia o vídeo aprovado pela API oficial da plataforma.
+      No TikTok, o vídeo vai para a caixa de entrada do app (o criador confere e toca em Publicar) ou é publicado direto,
+      com a privacidade que o criador escolheu.</li>
+  </ol>
+
+  <h2>Uso do TikTok</h2>
+  <div class="card">
+    <p>O LGM usa a <strong>Content Posting API</strong> e o <strong>Login Kit para computador</strong> do TikTok, somente para
+    publicar vídeos nas contas do próprio criador que as conectou. Permissões pedidas:</p>
+    <ul>
+      <li><code>user.info.basic</code>: mostrar o nome da conta conectada;</li>
+      <li><code>video.upload</code>: enviar o vídeo para a caixa de entrada do TikTok do criador;</li>
+      <li><code>video.publish</code>: publicar o vídeo diretamente, quando o criador escolhe esse modo.</li>
+    </ul>
+    <p>O LGM não lê mensagens, seguidores, comentários nem vídeos de outras pessoas, e não vende nem compartilha dados.</p>
+  </div>
+
+  <h2>Quem pode usar</h2>
+  <p>O LGM não é um serviço aberto ao público: não há cadastro nem venda. Ele roda no computador do criador e só publica nas
+  contas que o próprio criador conectou.</p>
+
+  <hr>
+
+  <h2 lang="en">In English</h2>
+  <div lang="en">
+    <p><strong>LGM Gerenciador de Conteúdo</strong> is a personal desktop tool that runs on the creator's own computer. It publishes
+    the short videos the creator has <strong>approved</strong> to the creator's own YouTube, TikTok, Instagram and Facebook accounts,
+    at the times the creator scheduled or when the creator clicks "Post now".</p>
+    <p>On TikTok it uses Login Kit for Desktop and the Content Posting API (scopes <code>user.info.basic</code>,
+    <code>video.upload</code>, <code>video.publish</code>) only to upload or publish the creator's own videos to the accounts the creator
+    connected. Passwords are never requested or stored, and no data is sold or shared.</p>
+    <p>See the <a href="termos.html#en">Terms of Service</a> and the <a href="privacidade.html#en">Privacy Policy</a>.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="termos.html">Termos de uso</a>
+    <a href="privacidade.html">Política de privacidade</a>
+    <a href="https://github.com/LeonardoGhisioMassoni/lgm-site/issues">Contato</a>
+  </div>
+</footer>
+</body>
+</html>
